@@ -20,7 +20,11 @@ function toMinutes(t) {
 function format(total) {
   var h = Math.floor(total / 60);
   var m = total % 60;
-  return h + ':' + m;
+
+  var hours = String(h).padStart(2, '0');
+  var minutes = String(m).padStart(2, '0');
+
+  return hours + ':' + minutes;
 }
 
 function nextAfter(list, nowMinutes) {
